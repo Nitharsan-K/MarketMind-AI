@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+openai
+httpx
+beautifulsoup4
+python-dotenv
+pydantic-settings
+sqlalchemy
+psycopg[binary]
+email-validator
+reportlab
